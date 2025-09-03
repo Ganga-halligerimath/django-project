@@ -21,4 +21,9 @@ from app.views import *
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('ganga/',ganga,name='ganga'),
+    path('test/',test,name='test'),
+    path('test1/',test1,name='test1'),
+    path('test2/',test2,name='test2'),
+    path('test3/',test3,name='test3'),
+
 ]
